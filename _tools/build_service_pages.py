@@ -9,7 +9,7 @@ import html, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://themethodhome.com"
-CSS_V = "13"
+CSS_V = "14"
 JS_V = "12"
 
 CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'
@@ -202,7 +202,7 @@ def page(slug):
         f'''        <a class="service-card" href="#contact" data-space="{e(space_value)}">
           <h3>{e(h)}</h3>
           <p>{e(t)}</p>
-          <span class="card-link">Get a free quote <span aria-hidden="true">&rarr;</span></span>
+          <span class="card-link">Book a consultation <span aria-hidden="true">&rarr;</span></span>
         </a>''' for h, t in p["inc"])
 
     others = "\n".join(
@@ -385,8 +385,8 @@ def page(slug):
   <section id="contact" class="band">
     <div class="wrap">
       <div>
-        <p class="eyebrow">Get started</p>
-        <h2>Get a free quote.</h2>
+        <p class="eyebrow">By appointment</p>
+        <h2>Begin with a <i>private</i> walkthrough.</h2>
         <p class="contact-intro">Tell us about the space. Here's what happens next:</p>
         <ol class="next-steps">
           <li><b>1</b><span><strong>We reply within one business day</strong> from your local team's inbox.</span></li>
