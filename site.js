@@ -52,6 +52,7 @@
 (function(){
   var QUOTE_API = "https://themethodhome-reviews.the-method-home.workers.dev";
   var form = document.getElementById('quoteForm'), done = document.getElementById('done');
+  if (!form) return;
   var space = document.getElementById('space'), msg = document.getElementById('quoteMsg');
   var btn = document.getElementById('submitBtn');
   var tq = document.getElementById('tabQuote'), ta = document.getElementById('tabAsk');

@@ -42,7 +42,8 @@
   .sheet-head{display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; padding:32px clamp(20px,5vw,44px); border-bottom:1px solid var(--line);}
   .logo-lockup{display:flex; align-items:center; gap:14px; margin-bottom:18px; text-decoration:none;}
   .logo-lockup img{width:56px; height:56px; border-radius:50%; flex:none;}
-  .logo-lockup span{font-family:var(--display); font-size:clamp(1.3rem,3.4vw,1.7rem); text-transform:uppercase; letter-spacing:.045em; white-space:nowrap;}
+  .logo-lockup span{font-family:var(--display); font-size:clamp(1.9rem,4.6vw,2.4rem); line-height:1; white-space:nowrap; color:var(--ink);}
+  .logo-lockup i{color:var(--wood-ink);}
   .sheet-head h1{font-size:clamp(2rem,5vw,2.8rem); margin-bottom:10px;}
   .meta{display:grid; grid-template-columns:auto auto; gap:4px 18px; font-size:.92rem; align-content:start; margin:0;}
   .meta dt{color:var(--ink-mute);} .meta dd{margin:0; font-weight:600; font-variant-numeric:tabular-nums;}
@@ -91,7 +92,7 @@
   <div class="loading" id="loading"><div class="spinner" aria-hidden="true"></div><p>Loading your estimate&hellip;</p></div>
 
   <div class="missing" id="missing" hidden>
-    <a class="logo-lockup" href="/" style="justify-content:center"><img src="/nav-badge.png" alt="" width="56" height="56"><span>The Method Home</span></a>
+    <a class="logo-lockup" href="/" style="justify-content:center"><span>The Method <i>Home</i></span></a>
     <h1>Estimate not found</h1>
     <p id="missingText">Check the link in your email, or contact us and we'll send it again.</p>
     <p class="questions">Email <a href="mailto:InfoNY@themethodhome.com">InfoNY@themethodhome.com</a> or <a href="mailto:InfoFL@themethodhome.com">InfoFL@themethodhome.com</a></p>
@@ -102,7 +103,7 @@
     <article class="sheet">
       <header class="sheet-head">
         <div>
-          <a class="logo-lockup" href="/"><img src="/nav-badge.png" alt="The Method Home logo" width="56" height="56"><span>The Method Home</span></a>
+          <a class="logo-lockup" href="/"><span>The Method <i>Home</i></span></a>
           <h1>Estimate</h1>
           <span class="pill" id="statusPill"></span>
         </div>
