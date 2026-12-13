@@ -1,4 +1,28 @@
 (function(){
+  // New Year Reset banner: shows through Jan 31, 2027, dismissible (remembered per browser).
+  if (new Date() > new Date(2027, 0, 31, 23, 59, 59)) return;
+  try { if (localStorage.getItem('tmhPromoNY27') === '1') return; } catch (e) {}
+  var header = document.querySelector('header.site');
+  if (!header) return;
+  var target = document.getElementById('contact') ? '#contact' : '/#contact';
+  var bar = document.createElement('div');
+  bar.className = 'promo-bar';
+  bar.setAttribute('role', 'region');
+  bar.setAttribute('aria-label', 'Announcement');
+  bar.innerHTML = '<div class="promo-in wrap"><p><strong>New Year Reset.</strong> <span class="promo-long">January is Get Organized Month. </span>Start 2027 with one room that works.</p>' +
+    '<a class="promo-cta" href="' + target + '">Book a free walkthrough <span aria-hidden="true">&rarr;</span></a>' +
+    '<button class="promo-x" type="button" aria-label="Dismiss announcement">&times;</button></div>';
+  header.parentNode.insertBefore(bar, header);
+  bar.querySelector('.promo-cta').addEventListener('click', function(){
+    if (window.gtag) gtag('event', 'promo_click', {promo: 'new_year_reset'});
+  });
+  bar.querySelector('.promo-x').addEventListener('click', function(){
+    bar.remove();
+    try { localStorage.setItem('tmhPromoNY27', '1'); } catch (e) {}
+  });
+})();
+
+(function(){
   // On a refresh, always start at the top (ignore saved scroll and any #section in the address).
   // Fresh visits to a shared link like /#contact still jump to that section.
   var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
