@@ -173,7 +173,7 @@ def page(slug):
             "name": "The Method Home",
             "url": SITE + "/",
             "telephone": "+1-917-480-9182",
-            "image": SITE + "/og-image.jpg",
+            "image": SITE + "/og-image.jpg?v=2",
         },
         "areaServed": [
             {"@type": "City", "name": "New York, NY"},
@@ -264,11 +264,11 @@ def page(slug):
 <meta property="og:title" content="{p["title"]}">
 <meta property="og:description" content="{e(p["desc"])}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/og-image.jpg">
+<meta property="og:image" content="{SITE}/og-image.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 {ld}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&display=swap">
