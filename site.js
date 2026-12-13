@@ -177,7 +177,7 @@
   // Gentle fade-in for sections below the fold. Content above the fold is never hidden.
   if (!('IntersectionObserver' in window)) return;
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var els = document.querySelectorAll('main section:not(.hero) .section-head, main section:not(.hero) .service-grid, main section:not(.hero) .process-list, main section:not(.hero) .svc-list, main section:not(.hero) .founder-card, main section:not(.hero) .proof, main section:not(.hero) .why, main section:not(.hero) .region-grid, main section:not(.hero) .faq-list, main section:not(.hero) .consult, main section:not(.hero) .ba-pair, .ba-cta, .inspo-copy, #contact .wrap > *, .hx-head, .hx-bento, .hx-consult, .hx-method-intro, .hx-steps, .hx-work-copy, .ba-stage, .hx-quote, .hx-team, .hx-cities, #faq .hx-h2, .hx-faq');
+  var els = document.querySelectorAll('main section:not(.hero) .section-head, main section:not(.hero) .service-grid, main section:not(.hero) .process-list, main section:not(.hero) .svc-list, main section:not(.hero) .founder-card, main section:not(.hero) .proof, main section:not(.hero) .why, main section:not(.hero) .region-grid, main section:not(.hero) .faq-list, main section:not(.hero) .consult, main section:not(.hero) .ba-pair, .ba-cta, .inspo-copy, #contact .wrap > *, .hx-head, .hx-bento, .hx-consult, .hx-method-intro, .hx-steps, .hx-work-copy, .ba-stage, .hx-quote, .hx-team, .hx-cities, #faq .hx-h2, .hx-faq, .lx-mani blockquote, .lx-rows, .lx-steps, .lx-ba, .lx-found, .lx-cities, .lx-faq');
   var vh = window.innerHeight;
   var io = new IntersectionObserver(function(entries){
     entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });

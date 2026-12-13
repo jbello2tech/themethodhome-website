@@ -9,8 +9,8 @@ import html, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://themethodhome.com"
-CSS_V = "12"
-JS_V = "11"
+CSS_V = "13"
+JS_V = "12"
 
 CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'
 MAIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></svg>'
@@ -239,7 +239,7 @@ def page(slug):
       </div>
       <div class="ba-cta">
         <p>Have a closet that looks like the before?</p>
-        <a href="#contact" class="btn btn-primary" data-space="Closet">Get a Free Quote</a>
+        <a href="#contact" class="btn btn-primary" data-space="Closet">Book a free consultation</a>
       </div>
     </div>
   </section>
@@ -262,7 +262,7 @@ def page(slug):
 <link rel="preload" href="/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="description" content="{e(p["desc"])}">
-<meta name="theme-color" content="#2A201B">
+<meta name="theme-color" content="#17110E">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Method Home">
@@ -289,7 +289,7 @@ def page(slug):
         <h1>{p["h1"]}</h1>
         <p class="lede">{e(p["lede"])}</p>
         <div class="hero-ctas">
-          <a href="#contact" class="btn btn-primary" data-space="{e(space_value)}">Get a Free Quote</a>
+          <a href="#contact" class="btn btn-primary" data-space="{e(space_value)}">Book a free consultation</a>
           <a href="sms:+19174809182" class="btn btn-ghost">Text (917) 480-9182</a>
         </div>
         <ul class="trust">
@@ -432,7 +432,7 @@ def page(slug):
 {footer()}
 
 <div class="mobile-bar" id="mobileBar">
-  <a href="#contact" class="btn btn-primary">Free Quote</a>
+  <a href="#contact" class="btn btn-primary">Consultation</a>
   <a href="sms:+19174809182" class="btn btn-ghost" aria-label="Text us at (917) 480-9182">{SMS}Text</a>
   <a href="#where" class="btn btn-ghost" aria-label="Email us">{MAIL}Email</a>
 </div>
@@ -456,7 +456,7 @@ def header(home=False):
     <a class="wordmark" href="/">The Method <i>Home</i></a>
     <div class="nav-right">
       <a class="nav-text" href="sms:+19174809182">Text (917) 480-9182</a>
-      <a href="{cta}" class="nav-cta">Free Quote</a>
+      <a href="{cta}" class="nav-cta">Book a consultation</a>
       <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMobile" aria-label="Open menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
     </div>
   </nav>
@@ -469,7 +469,7 @@ def header(home=False):
     <a href="/#reviews" data-reviews hidden>Reviews</a>
     <a href="/#faq">FAQ</a>
     <a href="sms:+19174809182">Text (917) 480-9182</a>
-    <a href="{cta}" class="btn btn-primary">Get a Free Quote</a>
+    <a href="{cta}" class="btn btn-primary">Book a free consultation</a>
   </div>
 </header>"""
 
