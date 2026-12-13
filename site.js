@@ -46,7 +46,7 @@
     toggle.setAttribute('aria-expanded', String(open));
   });
   mobile.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMenu); });
-  window.addEventListener('resize', function(){ if (window.innerWidth > 520) closeMenu(); });
+  window.addEventListener('resize', function(){ if (window.innerWidth > 900) closeMenu(); });
 })();
 
 (function(){
@@ -176,7 +176,7 @@
   // Gentle fade-in for sections below the fold. Content above the fold is never hidden.
   if (!('IntersectionObserver' in window)) return;
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var els = document.querySelectorAll('main section:not(.hero) .section-head, main section:not(.hero) .service-grid, main section:not(.hero) .process-list, main section:not(.hero) .svc-list, main section:not(.hero) .founder-card, main section:not(.hero) .proof, main section:not(.hero) .why, main section:not(.hero) .region-grid, main section:not(.hero) .faq-list, main section:not(.hero) .consult, main section:not(.hero) .ba-pair, .ba-cta, .inspo-copy, #contact .wrap > *');
+  var els = document.querySelectorAll('main section:not(.hero) .section-head, main section:not(.hero) .service-grid, main section:not(.hero) .process-list, main section:not(.hero) .svc-list, main section:not(.hero) .founder-card, main section:not(.hero) .proof, main section:not(.hero) .why, main section:not(.hero) .region-grid, main section:not(.hero) .faq-list, main section:not(.hero) .consult, main section:not(.hero) .ba-pair, .ba-cta, .inspo-copy, #contact .wrap > *, .hx-head, .hx-bento, .hx-consult, .hx-method-intro, .hx-steps, .hx-work-copy, .ba-stage, .hx-quote, .hx-team, .hx-cities, #faq .hx-h2, .hx-faq');
   var vh = window.innerHeight;
   var io = new IntersectionObserver(function(entries){
     entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
@@ -213,4 +213,19 @@
   if ('IntersectionObserver' in window){
     new IntersectionObserver(function(en){ if (en[0].isIntersecting) start(); }, {threshold:.3}).observe(art);
   } else { start(); }
+})();
+
+(function(){
+  // Before/after toggle on the homepage (#work).
+  var stage = document.getElementById('baStage'), tag = document.getElementById('baTag');
+  if (!stage) return;
+  var btns = document.querySelectorAll('[data-ba]');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var v = b.getAttribute('data-ba');
+      stage.setAttribute('data-view', v);
+      btns.forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      if (tag){ tag.textContent = v === 'after' ? 'After' : 'Before'; tag.classList.toggle('ba-tag-after', v === 'after'); }
+    });
+  });
 })();

@@ -16,15 +16,35 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/styles.css?v=9">
+<link rel="stylesheet" href="/styles.css?v=10">
 
 <header class="site">
-  <nav class="nav wrap">
-    <a class="wordmark" href="/"><img src="/nav-badge.png" alt="" width="42" height="42">The Method Home</a>
-    <ul class="nav-links">
-      <li><a href="/#contact" class="nav-cta">Get a Free Quote</a></li>
+  <nav class="nav nav3 wrap" aria-label="Main">
+    <ul class="nav-left">
+      <li><a href="/#services">Services</a></li>
+      <li><a href="/#method">The Method</a></li>
+      <li><a href="/#work">Our Work</a></li>
+      <li><a href="/#cities">Cities</a></li>
+      <li data-reviews hidden><a href="/#reviews">Reviews</a></li>
     </ul>
+    <a class="wordmark" href="/">The Method <i>Home</i></a>
+    <div class="nav-right">
+      <a class="nav-text" href="sms:+19174809182">Text (917) 480-9182</a>
+      <a href="/#contact" class="nav-cta">Free Quote</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMobile" aria-label="Open menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
+    </div>
   </nav>
+  <div class="nav-mobile wrap" id="navMobile" hidden>
+    <a href="/">Home</a>
+    <a href="/#services">Services</a>
+    <a href="/#method">The Method</a>
+    <a href="/#work">Our Work</a>
+    <a href="/#cities">Cities</a>
+    <a href="/#reviews" data-reviews hidden>Reviews</a>
+    <a href="/#faq">FAQ</a>
+    <a href="sms:+19174809182">Text (917) 480-9182</a>
+    <a href="/#contact" class="btn btn-primary">Get a Free Quote</a>
+  </div>
 </header>
 
 <main id="top" class="city">
@@ -53,3 +73,46 @@
     </div>
   </section>
 </main>
+
+<footer class="foot3">
+  <div class="wrap">
+    <p class="foot-mark">The Method <i>Home</i></p>
+    <div class="foot">
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/custom-closet-systems.html">Closet systems</a></li>
+          <li><a href="/pantry-organization.html">Pantry organization</a></li>
+          <li><a href="/kitchen-organization.html">Kitchen organization</a></li>
+          <li><a href="/bathroom-organization.html">Bathroom organization</a></li>
+          <li><a href="/wardrobe-editing.html">Wardrobe editing</a></li>
+          <li><a href="/whole-home-organization.html">Whole-home organization</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cities</h4>
+        <ul>
+          <li><a href="/closet-organization-nyc.html">New York City</a></li>
+          <li><a href="/closet-organization-orlando.html">Orlando, FL</a></li>
+        </ul>
+        <h4 class="foot-gap">Explore</h4>
+        <ul>
+          <li><a href="/#method">The Method</a></li>
+          <li><a href="/reviews/">Reviews</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:InfoNY@themethodhome.com"><strong>New York:</strong> InfoNY@themethodhome.com</a></li>
+          <li><a href="mailto:InfoFL@themethodhome.com"><strong>Orlando:</strong> InfoFL@themethodhome.com</a></li>
+          <li><a href="sms:+19174809182"><strong>Text:</strong> (917) 480-9182</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 The Method Home &middot; New York, NY &amp; Orlando, FL &middot; <a href="/privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<script src="/site.js?v=10" defer></script>
