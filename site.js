@@ -58,13 +58,15 @@
   var tq = document.getElementById('tabQuote'), ta = document.getElementById('tabAsk');
   var mode = 'quote';
 
+  var msgLbl = document.getElementById('msgLabel');
+  var quoteLabelHTML = msgLbl.innerHTML, quoteBtnText = btn.textContent;
   function setMode(m){
     mode = m;
     tq.setAttribute('aria-selected', String(m === 'quote'));
     ta.setAttribute('aria-selected', String(m === 'ask'));
     document.querySelectorAll('.quote-only').forEach(function(el){ el.hidden = m !== 'quote'; });
-    document.getElementById('msgLabel').textContent = m === 'quote' ? 'Tell us about the space' : 'Your question';
-    btn.textContent = m === 'quote' ? 'Send Request' : 'Send Question';
+    if (m === 'quote') { msgLbl.innerHTML = quoteLabelHTML; btn.textContent = quoteBtnText; }
+    else { msgLbl.textContent = 'Your question'; btn.textContent = 'Send Question'; }
     document.getElementById('message').required = m === 'ask';
   }
   tq.addEventListener('click', function(){ setMode('quote'); });
