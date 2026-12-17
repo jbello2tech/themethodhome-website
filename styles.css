@@ -786,3 +786,13 @@ main.city #process > .wrap, main.city #contact > .wrap{width:calc(100% - 48px); 
 .m4-book-slim{display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap;}
 .m4-book-slim .btn-ghost{border-color:#fff;}
 .m4-book-slim .btn-primary:hover{background:#2A2724;}
+
+/* Founders strip (homepage) */
+.m4-founders-strip{padding-block:0 !important;}
+.m4-fstrip{display:flex; align-items:center; gap:16px; padding:18px 24px; background:#fff; border:1px solid var(--line); border-radius:999px; text-decoration:none; color:#111; width:fit-content; max-width:100%; margin-inline:auto; transition:border-color .2s;}
+.m4-fstrip:hover{border-color:#111;}
+.m4-fdots{display:flex; flex:none;}
+.m4-fdots i{font-style:normal; width:38px; height:38px; border-radius:50%; background:var(--wood-tint); color:var(--terra-ink); border:2px solid #fff; display:grid; place-items:center; font-size:.72rem; font-weight:600; letter-spacing:-.02em;}
+.m4-fdots i + i{margin-left:-6px;}
+.m4-ftext{font-size:1rem;}
+.m4-ftext strong{color:var(--terra-ink); font-weight:600; white-space:nowrap;}
