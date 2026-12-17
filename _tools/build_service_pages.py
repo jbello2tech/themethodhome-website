@@ -9,7 +9,7 @@ import html, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://themethodhome.com"
-CSS_V = "16"
+CSS_V = "18"
 JS_V = "13"
 
 CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'
@@ -351,7 +351,7 @@ def page(slug):
         </div>
         <div>
           <blockquote>&ldquo;A good system isn&rsquo;t the one that looks best on install day. <span>It&rsquo;s the one still working a year later.</span>&rdquo;</blockquote>
-          <p class="bio">The Method Home is run by its three founders, who design every project. No subcontractor hand-offs: the people who plan your space are the people who build it. <a href="/#founder" class="inline-link">Meet the founders</a></p>
+          <p class="bio">The Method Home is run by its three founders, who design every project. No subcontractor hand-offs: the people who plan your space are the people who build it. <a href="/about.html" class="inline-link">Meet the founders</a></p>
         </div>
       </div>
     </div>
@@ -466,6 +466,7 @@ def header(home=False):
     <a href="/#work">Our work</a>
     <a href="/#cities">Cities</a>
     <a href="/#reviews" data-reviews hidden>Reviews</a>
+    <a href="/about.html">About</a>
     <a href="sms:+19174809182">Text (917) 480-9182</a>
     <a href="{cta}" class="btn btn-primary">Book a free consult</a>
   </div>
@@ -492,6 +493,7 @@ def footer():
         </ul>
         <h4 class="foot-gap">Explore</h4>
         <ul>
+          <li><a href="/about.html">About the founders</a></li>
           <li><a href="/#how">How it works</a></li>
           <li><a href="/reviews/">Reviews</a></li>
         </ul>

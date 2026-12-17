@@ -771,3 +771,18 @@ main.city #process > .wrap, main.city #contact > .wrap{width:calc(100% - 48px); 
 @media (max-width:560px){ .m4-tiles{grid-template-columns:repeat(2,minmax(0,1fr));} .m4-tiles a{padding:10px 10px 14px; gap:10px;} .m4-tile-name{font-size:1rem;} .m4-tile-name .m4-arrow{display:none;} }
 @media (prefers-reduced-motion: reduce){ .m4-anim .o, .m4-anim .l, .m4-sweep-after, .m4-tag{animation:none !important;} .m4-sweep-bar, .m4-tag-before{display:none;} .m4-tag-after{opacity:1;} }
 @media (min-width:901px){ .m4-tiles{grid-template-columns:repeat(3,minmax(0,1fr));} }
+/* about page (2026-12-17) */
+.m4-about-hero{padding-bottom:0 !important;}
+.m4-about-hero h1{font-size:clamp(2.8rem,6vw,5.2rem); line-height:.95; letter-spacing:-.045em; margin:0 0 20px;}
+.m4-team{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)); gap:12px;}
+.m4-team li{background:#fff; border:1px solid var(--line); border-radius:24px; padding:28px; display:flex; flex-direction:column; gap:6px;}
+.m4-avatar{width:64px; height:64px; border-radius:50%; background:var(--wood-tint); color:var(--terra-ink); display:grid; place-items:center; font-weight:600; font-size:1.15rem; margin-bottom:14px;}
+.m4-team h2{font-size:1.5rem; letter-spacing:-.03em; margin:0;}
+.m4-role{margin:0; font-size:.9rem; font-weight:600; color:var(--terra-ink);}
+.m4-team p:last-child{margin:6px 0 0; color:var(--ink-soft);}
+.m4-quote{display:block;}
+.m4-quote blockquote{margin:0; font-size:clamp(1.6rem,3.2vw,2.6rem); line-height:1.15; letter-spacing:-.03em; font-weight:600; max-width:24ch;}
+.m4-quote p{margin:18px 0 0; color:var(--terra-soft); font-weight:600;}
+.m4-book-slim{display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap;}
+.m4-book-slim .btn-ghost{border-color:#fff;}
+.m4-book-slim .btn-primary:hover{background:#2A2724;}
